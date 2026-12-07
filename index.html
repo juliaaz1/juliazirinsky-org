@@ -3,16 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>A graduate scholarship at UNLV</title>
-<meta name="description" content="A scholarship for a UNLV graduate student, chosen by UNLV.">
+<meta name="description" content="A scholarship for a UNLV graduate student, chosen by UNLV. Coming soon.">
 <link rel="canonical" href="https://juliazirinsky.org/">
 <meta name="theme-color" content="#0b1430">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face {
+  font-family: "Cormorant Garamond";
+  font-style: normal;
+  font-weight: 300 400;
+  font-display: swap;
+  src: url(fonts/cormorant-garamond-latin.woff2) format("woff2");
+}
 :root { --night: #0b1430; --text: #dfe4f2; --muted: #a7b1cf; --line: rgba(167, 177, 207, .35); }
 * { box-sizing: border-box; }
 html, body { min-height: 100%; }
@@ -29,23 +34,19 @@ body {
 main { max-width: 36rem; text-align: center; }
 h1 { font-size: clamp(22px, 4vw, 38px); line-height: 1.25; margin: 0 -.14em 2.4rem 0; font-weight: 300; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
 p { font-size: clamp(17px, 2.2vw, 19px); line-height: 1.65; margin: 0 0 1.2rem; }
-.give {
+.soon {
   display: inline-block;
-  margin: 1.4rem 0 1.6rem;
+  margin: 1.4rem 0 .4rem;
   padding: .7rem 2.2rem;
-  border: 1px solid var(--text);
+  border: 1px solid var(--line);
   border-radius: 2px;
-  color: #fff;
-  text-decoration: none;
+  color: var(--muted);
   font-size: 18px;
   letter-spacing: .14em;
   text-transform: uppercase;
 }
-.give:hover, .give:focus-visible { background: rgba(255, 255, 255, .08); }
-.note { font-size: 15px; color: var(--muted); }
 .help { margin-top: 2.6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
 .help a { color: var(--text); white-space: nowrap; }
-.todo { background: #f3e37a; color: #0b1430; padding: 0 .25em; font-style: normal; }
 </style>
 </head>
 <body>
@@ -53,11 +54,10 @@ p { font-size: clamp(17px, 2.2vw, 19px); line-height: 1.65; margin: 0 0 1.2rem; 
   <h1>A graduate scholarship at UNLV</h1>
 
   <p>Helping survivors of violence continue their education is a cause close to my heart.</p>
-  <p>This scholarship supports a graduate student at UNLV. Any graduate student can apply by writing about themselves and what violence means to them. No one is asked to share their own history.</p>
-  <p>UNLV chooses the recipient. Over time, I hope to bring the scholarship to more universities.</p>
+  <p>This scholarship will support a graduate student at UNLV. Any graduate student will be able to apply by writing about themselves and what violence means to them. No one will be asked to share their own history.</p>
+  <p>UNLV will choose the recipient. Over time, I hope to bring the scholarship to more universities.</p>
 
-  <a class="give" href="#">Give</a>
-
+  <p class="soon">Coming soon</p>
 
   <p class="help">If you or someone you know needs help, the National Domestic Violence Hotline is open 24 hours: call <a href="tel:+18007997233">1-800-799-7233</a> or text START to <a href="sms:88788">88788</a>.</p>
 </main>
